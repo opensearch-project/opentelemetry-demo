@@ -13,7 +13,6 @@ becoming a maintainer, see [CONTRIBUTING](CONTRIBUTING.md).
 | Eric Wei      | [mengweieric](https://github.com/mengweieric)   | Amazon      |
 | Joshua Li     | [joshuali925](https://github.com/joshuali925)   | Amazon      |
 | Shenoy Pratik | [ps48](https://github.com/ps48)                 | Amazon      |
-| Derek Ho      | [derek-ho](https://github.com/derek-ho)         | Amazon      |
 | Lior Perry    | [YANG-DB](https://github.com/YANG-DB)           | Amazon      |
 | Simeon Widdis | [swiddis](https://github.com/swiddis)           | Amazon      |
 | Vamsi Manohar | [vamsi-amazon](https://github.com/vamsi-amazon) | Amazon      |
@@ -35,5 +34,6 @@ becoming a maintainer, see [CONTRIBUTING](CONTRIBUTING.md).
 | Rupal Mahajan     | [rupal-bq](https://github.com/rupal-bq)           | Amazon      |
 | Peter Fitzgibbons | [pjfitzgibbons](https://github.com/pjfitzgibbons) | Amazon      |
 | Chen Dai          | [dai-chen](https://github.com/dai-chen)           | Amazon      |
+| Derek Ho      | [derek-ho](https://github.com/derek-ho)         | Amazon      |
 
 [1]: https://github.com/opensearch-project/.github/blob/main/RESPONSIBILITIES.md#maintainer-responsibilities
